@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>heard design system</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream: #F7F2EA;
+  --ink: #3B2F2A;
+  --amber: #E8A75C;
+  --amber-deep: #B8722F;
+  --sand: #EAD3B4;
+  --line: #E2D8C8;
+  --muted: #6F6154;
+  --paper: #FFFCF7;
+  --sans: "Manrope", system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: var(--sans);
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.55;
+  min-height: 100vh;
+}
+a { color: var(--amber-deep); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { width: min(720px, calc(100% - 48px)); margin: 0 auto; padding: 72px 0 96px; }
+.mark {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: var(--ink);
+  display: grid; place-items: center;
+  margin-bottom: 28px;
+}
+.mark svg { width: 34px; height: 34px; }
+.eyebrow {
+  font-size: 12px; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--muted); margin-bottom: 12px;
+}
+h1 {
+  font-size: clamp(36px, 6vw, 52px); font-weight: 700;
+  letter-spacing: -.045em; line-height: 1.05; margin-bottom: 16px;
+}
+.lede { font-size: 18px; color: var(--muted); max-width: 40ch; margin-bottom: 36px; }
+.card {
+  background: var(--paper); border: 1px solid var(--line);
+  border-radius: 16px; padding: 24px; margin-bottom: 16px;
+}
+.card h2 { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+.card p { color: var(--muted); font-size: 15px; margin-bottom: 14px; }
+.pill {
+  display: inline-flex; align-items: center; height: 36px; padding: 0 16px;
+  border-radius: 999px; background: var(--ink); color: var(--cream);
+  font-size: 14px; font-weight: 600;
+}
+.pill:hover { background: #2a211d; text-decoration: none; color: var(--cream); }
+.swatches { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px; }
+.swatch {
+  width: 72px; border-radius: 12px; overflow: hidden;
+  border: 1px solid var(--line); background: var(--paper);
+  font-size: 11px; font-weight: 600;
+}
+.swatch i { display: block; height: 36px; }
+.swatch span { display: block; padding: 8px; color: var(--muted); }
+.foot { margin-top: 40px; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20 50 A15 15 0 0 1 50 50 A15 15 0 0 0 80 50" fill="none" stroke="#F7F2EA" stroke-width="5.5" stroke-linecap="round"/>
+        <path d="M20 50 A15 15 0 0 0 50 50 A15 15 0 0 1 80 50" fill="none" stroke="#E8A75C" stroke-width="5.5" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <p class="eyebrow">Brand reference</p>
+    <h1>heard design system</h1>
+    <p class="lede">Public, viewable brand reference for agents and product work. Heard exists so the people closest to you can say anything to each other, and know it stayed between you.</p>
+    <div class="card">
+      <h2>Full brand reference</h2>
+      <p>Colours, type, marks, voice and product patterns in one page.</p>
+      <a class="pill" href="./reference/index.html">Open reference</a>
+    </div>
+    <div class="swatches" aria-label="Core palette">
+      <div class="swatch"><i style="background:#F7F2EA"></i><span>Cream</span></div>
+      <div class="swatch"><i style="background:#3B2F2A"></i><span>Ink</span></div>
+      <div class="swatch"><i style="background:#E8A75C"></i><span>Amber</span></div>
+      <div class="swatch"><i style="background:#B8722F"></i><span>Amber deep</span></div>
+      <div class="swatch"><i style="background:#EAD3B4"></i><span>Sand</span></div>
+    </div>
+    <p class="foot">Repo: <a href="https://github.com/braddown/heard-design-html">braddown/heard-design-html</a>. Same pattern as <a href="https://braddown.github.io/kudosity-design-html/">kudosity-design-html</a>.</p>
+  </main>
+</body>
+</html>
