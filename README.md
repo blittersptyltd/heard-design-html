@@ -2,7 +2,7 @@
 
 The [design site](https://blittersptyltd.github.io/heard-design-html/) brings together the [brand reference](https://blittersptyltd.github.io/heard-design-html/reference/index.html) and the [product component gallery](https://blittersptyltd.github.io/heard-design-html/components/).
 
-The brand reference covers colour, typography, marks and voice. The gallery shows content warnings, the post composer, People and Herd cards, the conversation list and agent access. Each example includes two states, light and dark previews and a link to the Storybook fixture used to capture it. Open the fixture in the Heard application’s Storybook to interact with the component.
+Foundations and components share the same navigation and visual tokens in `assets/system.css`. The foundation sections link directly to product examples and the [developer guides](https://developers.heardme.app/docs/getting-started). The gallery shows content warnings, the post composer, People and Herd cards, the conversation list and agent access. Each example includes two states, light and dark previews and a link to the Storybook fixture used to capture it. Open the fixture in the Heard application’s Storybook to interact with the component.
 
 ## Refresh the previews
 

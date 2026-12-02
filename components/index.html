@@ -2,49 +2,44 @@
 <html lang="en-AU">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Product components · heard design system</title>
-    <link rel="stylesheet" href="catalog.css" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Product components · Heard design system</title>
+    <link rel="icon" href="../assets/heard-mark.svg" />
+    <link rel="stylesheet" href="../assets/system.css" />
     <script src="catalog.js" defer></script>
   </head>
   <body>
-    <a href="#examples" class="skip">Skip to examples</a>
+    <a class="skip" href="#main">Skip to content</a>
     <header class="mast">
-      <div class="band">
-        <a href="../index.html" class="wordmark"
-          ><span aria-hidden="true"
-            ><svg
-              width="28"
-              height="28"
-              viewBox="0 0 100 100"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <path
-                d="M20 50 A15 15 0 0 1 50 50 A15 15 0 0 0 80 50"
-                fill="none"
-                stroke="#F7F2EA"
-                stroke-width="5.5"
-                stroke-linecap="round"
-              />
-              <path
-                d="M20 50 A15 15 0 0 0 50 50 A15 15 0 0 1 80 50"
-                fill="none"
-                stroke="#E8A75C"
-                stroke-width="5.5"
-                stroke-linecap="round"
-              /></svg
-          ></span>
-          heard design system</a
+      <div class="top wrap">
+        <a class="brand" href="../index.html"
+          ><img
+            src="../assets/heard-mark.svg"
+            alt=""
+            width="36"
+            height="36"
+          /><span>heard</span><small>Design system</small></a
         >
-        <a href="../reference/index.html">Brand reference</a>
+        <nav aria-label="Design system">
+          <a href="../index.html">Overview</a
+          ><a href="../reference/index.html">Foundations</a
+          ><a href="../components/index.html" aria-current="page">Components</a>
+        </nav>
+        <a
+          class="to-docs"
+          href="https://developers.heardme.app/docs/getting-started"
+          >Developer docs <span aria-hidden="true">↗</span></a
+        >
       </div>
     </header>
-    <main class="shell">
-      <h1>Product components</h1>
-      <p class="intro">
-        Explore the states, controls and themes used in Heard. Each preview is
-        captured from the application’s Storybook.
-      </p>
+    <main class="wrap" id="main" tabindex="-1">
+      <div class="pagehead">
+        <h1>Product components</h1>
+        <p class="deck">
+          Explore the controls people use in Heard. Choose a state and theme to
+          compare the Storybook examples.
+        </p>
+      </div>
       <div class="layout">
         <nav aria-label="Product components" class="rail">
           <h2>Components</h2>
@@ -125,6 +120,9 @@
               href="https://github.com/blittersptyltd/heard/blob/1a504ac476fb4207f0c3b5b4b4ff1768c4b5dc1a/apps/web/src/components/herds-feed.stories.tsx"
               >View Storybook source <span aria-hidden="true">↗</span></a
             >
+            <a class="related" href="../reference/index.html#colour"
+              >Colour and contrast →</a
+            >
           </section>
           <section id="composer" aria-labelledby="composer-title" class="entry">
             <h2 id="composer-title">Post composer</h2>
@@ -185,6 +183,9 @@
               class="source"
               href="https://github.com/blittersptyltd/heard/blob/1a504ac476fb4207f0c3b5b4b4ff1768c4b5dc1a/apps/web/src/components/post-composer.stories.tsx"
               >View Storybook source <span aria-hidden="true">↗</span></a
+            >
+            <a class="related" href="../reference/index.html#typography"
+              >Interface typography →</a
             >
           </section>
           <section id="person" aria-labelledby="person-title" class="entry">
@@ -247,6 +248,9 @@
               href="https://github.com/blittersptyltd/heard/blob/1a504ac476fb4207f0c3b5b4b4ff1768c4b5dc1a/apps/web/src/components/people-card.stories.tsx"
               >View Storybook source <span aria-hidden="true">↗</span></a
             >
+            <a class="related" href="../reference/index.html#typography"
+              >Type scale →</a
+            >
           </section>
           <section id="herd" aria-labelledby="herd-title" class="entry">
             <h2 id="herd-title">Herd cards</h2>
@@ -305,6 +309,9 @@
               href="https://github.com/blittersptyltd/heard/blob/1a504ac476fb4207f0c3b5b4b4ff1768c4b5dc1a/apps/web/src/components/herd-card.stories.tsx"
               >View Storybook source <span aria-hidden="true">↗</span></a
             >
+            <a class="related" href="../reference/index.html#typography"
+              >Interface typography →</a
+            >
           </section>
           <section id="inbox" aria-labelledby="inbox-title" class="entry">
             <h2 id="inbox-title">Conversation list</h2>
@@ -361,6 +368,9 @@
               class="source"
               href="https://github.com/blittersptyltd/heard/blob/1a504ac476fb4207f0c3b5b4b4ff1768c4b5dc1a/apps/web/src/components/conversation-list.stories.tsx"
               >View Storybook source <span aria-hidden="true">↗</span></a
+            >
+            <a class="related" href="../reference/index.html#applications"
+              >Messaging in use →</a
             >
           </section>
           <section id="role" aria-labelledby="role-title" class="entry">
@@ -420,9 +430,18 @@
               href="https://github.com/blittersptyltd/heard/blob/1a504ac476fb4207f0c3b5b4b4ff1768c4b5dc1a/apps/web/src/components/agent-access-summary.stories.tsx"
               >View Storybook source <span aria-hidden="true">↗</span></a
             >
+            <a class="related" href="../reference/index.html#values"
+              >Plain language and privacy →</a
+            >
           </section>
         </div>
       </div>
     </main>
+    <footer class="wrap">
+      <a href="../index.html">Heard design system</a
+      ><a href="https://github.com/blittersptyltd/heard-design-html"
+        >View on GitHub ↗</a
+      >
+    </footer>
   </body>
 </html>
