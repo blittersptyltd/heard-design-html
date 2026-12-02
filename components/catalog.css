@@ -1,0 +1,238 @@
+:root {
+  --cream: #f7f2ea;
+  --paper: #fffcf7;
+  --ink: #3b2f2a;
+  --muted: #67594e;
+  --line: #dcd0c1;
+  --ochre: #825025;
+  font:
+    100%/1.5 "Manrope",
+    system-ui,
+    sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+}
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  margin: 0;
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.22em;
+}
+:focus-visible {
+  outline: 3px solid var(--ochre);
+  outline-offset: 3px;
+}
+.skip {
+  position: absolute;
+  left: 8px;
+  top: -5rem;
+  background: white;
+  padding: 12px;
+  z-index: 1;
+}
+.skip:focus {
+  top: 8px;
+}
+.mast {
+  border-bottom: 1px solid var(--line);
+}
+.band,
+.shell {
+  max-width: 73rem;
+  margin: auto;
+  padding-inline: clamp(1rem, 4vw, 3.5rem);
+}
+.band {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.band a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 56px;
+  font-size: 0.875rem;
+}
+.band .wordmark {
+  gap: 0.6rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.wordmark span {
+  display: grid;
+  place-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  color: #f7d8b2;
+  background: var(--ink);
+  font:
+    24px Georgia,
+    serif;
+}
+.shell {
+  padding-block: clamp(2rem, 5vw, 4rem);
+}
+h1,
+h2,
+p,
+figure {
+  margin: 0;
+}
+h1 {
+  font-size: clamp(2.4rem, 5.5vw, 4.5rem);
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+.intro {
+  margin-block: 1rem clamp(1.6rem, 4vw, 3rem);
+  color: var(--muted);
+  max-width: 54ch;
+  font-size: 1.1rem;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(10rem, 14rem) minmax(0, 1fr);
+  gap: clamp(1rem, 4vw, 4rem);
+  border-top: 1px solid var(--line);
+  padding-top: 1.5rem;
+}
+.rail h2,
+legend {
+  font:
+    650 0.8rem/1.5 system-ui,
+    sans-serif;
+  color: var(--muted);
+}
+.rail h2 {
+  margin: 0 0 0.65rem 0.7rem;
+}
+.rail a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.4rem 0.75rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.rail a:hover {
+  text-decoration: underline;
+}
+.rail a[aria-current] {
+  font-weight: 650;
+  color: #583910;
+  background: #eedcc4;
+}
+.entry {
+  margin-bottom: 2.5rem;
+}
+.entry h2 {
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+}
+.entry > p {
+  color: var(--muted);
+  max-width: 66ch;
+  margin: 0.75rem 0 1.1rem;
+}
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+legend {
+  padding: 0;
+  margin-bottom: 0.3rem;
+}
+fieldset label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 44px;
+  padding: 0.4rem 0.65rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+fieldset input {
+  accent-color: var(--ochre);
+}
+#themes {
+  float: right;
+  margin: 0 0 1rem 1.5rem;
+}
+.variants {
+  clear: both;
+}
+.stage {
+  display: grid;
+  place-items: center;
+  min-height: 15rem;
+  margin-top: 0.5rem;
+  padding: clamp(0.75rem, 4vw, 2.5rem);
+  border-radius: 0.9rem;
+  border: 1px solid var(--line);
+  background-color: #eee6d9;
+  background-image: radial-gradient(#cfc3b4 0.8px, transparent 0.8px);
+  background-size: 10px 10px;
+}
+[data-theme="dark"] .stage {
+  background-color: #25272a;
+  background-image: radial-gradient(#494749 0.8px, transparent 0.8px);
+}
+.stage img {
+  display: block;
+  width: min(100%, var(--width));
+  height: auto;
+  border-radius: 0.5rem;
+  box-shadow: 0 5px 22px #31251417;
+}
+figcaption {
+  padding: 0.8rem 0 0.6rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+figcaption strong {
+  color: var(--ink);
+  margin-right: 0.35rem;
+}
+.source {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 44px;
+  font-size: 0.9rem;
+  color: var(--ochre);
+}
+@media (max-width: 48rem) {
+  .layout {
+    display: block;
+  }
+  .rail {
+    display: flex;
+    flex-wrap: wrap;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 0.9rem;
+    margin-bottom: 1.2rem;
+  }
+  .rail h2 {
+    width: 100%;
+    margin-left: 0;
+  }
+  .rail a {
+    font-size: 0.875rem;
+  }
+  #themes {
+    float: none;
+    margin: 0 0 0.75rem;
+  }
+}

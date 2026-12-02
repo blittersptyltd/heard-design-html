@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Product components · heard design system</title>
+    <link rel="stylesheet" href="catalog.css" />
+    <script src="catalog.js" defer></script>
+  </head>
+  <body>
+    <a href="#examples" class="skip">Skip to examples</a>
+    <header class="mast">
+      <div class="band">
+        <a href="../index.html" class="wordmark"
+          ><span aria-hidden="true"
+            ><svg
+              width="28"
+              height="28"
+              viewBox="0 0 100 100"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M20 50 A15 15 0 0 1 50 50 A15 15 0 0 0 80 50"
+                fill="none"
+                stroke="#F7F2EA"
+                stroke-width="5.5"
+                stroke-linecap="round"
+              />
+              <path
+                d="M20 50 A15 15 0 0 0 50 50 A15 15 0 0 1 80 50"
+                fill="none"
+                stroke="#E8A75C"
+                stroke-width="5.5"
+                stroke-linecap="round"
+              /></svg
+          ></span>
+          heard design system</a
+        >
+        <a href="../reference/index.html">Brand reference</a>
+      </div>
+    </header>
+    <main class="shell">
+      <h1>Product components</h1>
+      <p class="intro">
+        Explore the states, controls and themes used in Heard. Each preview is
+        captured from the application’s Storybook.
+      </p>
+      <div class="layout">
+        <nav aria-label="Product components" class="rail">
+          <h2>Components</h2>
+          <a href="#post">Content warnings</a>
+          <a href="#composer">Post composer</a>
+          <a href="#person">People cards</a>
+          <a href="#herd">Herd cards</a>
+          <a href="#inbox">Conversation list</a>
+          <a href="#role">Agent access</a>
+        </nav>
+        <div id="examples" tabindex="-1">
+          <fieldset id="themes" hidden>
+            <legend>Preview theme</legend>
+            <label
+              ><input
+                type="radio"
+                name="theme"
+                value="light"
+                checked
+              />Light</label
+            >
+            <label><input type="radio" name="theme" value="dark" />Dark</label>
+          </fieldset>
+          <section id="post" aria-labelledby="post-title" class="entry">
+            <h2 id="post-title">Content warnings</h2>
+            <p>
+              Use the amber panel to give readers context before they reveal a
+              post. Sensitive media has its own reveal control.
+            </p>
+            <fieldset class="variants" hidden>
+              <legend>Component state</legend>
+              <label
+                ><input
+                  type="radio"
+                  name="post-state"
+                  value="expanded"
+                  checked
+                />Post expanded</label
+              >
+              <label
+                ><input type="radio" name="post-state" value="covered" />Post
+                covered</label
+              >
+            </fieldset>
+            <figure data-state="expanded">
+              <div class="stage">
+                <img
+                  src="images/post-expanded-light.png"
+                  width="780"
+                  height="804"
+                  style="--width: 390px"
+                  alt="Content warnings in the post expanded state"
+                />
+              </div>
+              <figcaption>
+                <strong>Post expanded</strong> The caption is visible while the
+                photo stays covered. The warning panel can hide the whole post
+                again.
+              </figcaption>
+            </figure>
+            <figure data-state="covered">
+              <div class="stage">
+                <img
+                  src="images/post-covered-light.png"
+                  width="780"
+                  height="456"
+                  style="--width: 390px"
+                  alt="Content warnings in the post covered state"
+                />
+              </div>
+              <figcaption>
+                <strong>Post covered</strong> The reason and the Show control
+                remain visible above the engagement row.
+              </figcaption>
+            </figure>
+            <a
+              class="source"
+              href="https://github.com/blittersptyltd/heard/blob/1a504ac476fb4207f0c3b5b4b4ff1768c4b5dc1a/apps/web/src/components/herds-feed.stories.tsx"
+              >View Storybook source <span aria-hidden="true">↗</span></a
+            >
+          </section>
+          <section id="composer" aria-labelledby="composer-title" class="entry">
+            <h2 id="composer-title">Post composer</h2>
+            <p>
+              Keep the audience selector close to the publishing action. Authors
+              can add a warning to the text or mark the media as sensitive
+              independently.
+            </p>
+            <fieldset class="variants" hidden>
+              <legend>Component state</legend>
+              <label
+                ><input
+                  type="radio"
+                  name="composer-state"
+                  value="compose"
+                  checked
+                />Default</label
+              >
+              <label
+                ><input
+                  type="radio"
+                  name="composer-state"
+                  value="options"
+                />Warning options</label
+              >
+            </fieldset>
+            <figure data-state="compose">
+              <div class="stage">
+                <img
+                  src="images/composer-compose-light.png"
+                  width="1624"
+                  height="1344"
+                  style="--width: 812px"
+                  alt="Post composer in the default state"
+                />
+              </div>
+              <figcaption>
+                <strong>Default</strong> The composer opens with the writing
+                area, attachment tools, audience selector and publish button.
+              </figcaption>
+            </figure>
+            <figure data-state="options">
+              <div class="stage">
+                <img
+                  src="images/composer-options-light.png"
+                  width="1624"
+                  height="1344"
+                  style="--width: 812px"
+                  alt="Post composer in the warning options state"
+                />
+              </div>
+              <figcaption>
+                <strong>Warning options</strong> Opening the disclosure reveals
+                the optional warning text and sensitive-media checkbox.
+              </figcaption>
+            </figure>
+            <a
+              class="source"
+              href="https://github.com/blittersptyltd/heard/blob/1a504ac476fb4207f0c3b5b4b4ff1768c4b5dc1a/apps/web/src/components/post-composer.stories.tsx"
+              >View Storybook source <span aria-hidden="true">↗</span></a
+            >
+          </section>
+          <section id="person" aria-labelledby="person-title" class="entry">
+            <h2 id="person-title">People cards</h2>
+            <p>
+              A People card leads to a profile. Relationship actions live in a
+              separate row so they can be used without opening the profile.
+            </p>
+            <fieldset class="variants" hidden>
+              <legend>Component state</legend>
+              <label
+                ><input
+                  type="radio"
+                  name="person-state"
+                  value="request"
+                  checked
+                />Connection request</label
+              >
+              <label
+                ><input
+                  type="radio"
+                  name="person-state"
+                  value="connected"
+                />Connected</label
+              >
+            </fieldset>
+            <figure data-state="request">
+              <div class="stage">
+                <img
+                  src="images/person-request-light.png"
+                  width="764"
+                  height="400"
+                  style="--width: 382px"
+                  alt="People cards in the connection request state"
+                />
+              </div>
+              <figcaption>
+                <strong>Connection request</strong> Accept and Decline act on
+                the request directly from the card.
+              </figcaption>
+            </figure>
+            <figure data-state="connected">
+              <div class="stage">
+                <img
+                  src="images/person-connected-light.png"
+                  width="764"
+                  height="342"
+                  style="--width: 382px"
+                  alt="People cards in the connected state"
+                />
+              </div>
+              <figcaption>
+                <strong>Connected</strong> The connected example gives the
+                profile summary the full card, with the name, handle and
+                introduction together.
+              </figcaption>
+            </figure>
+            <a
+              class="source"
+              href="https://github.com/blittersptyltd/heard/blob/1a504ac476fb4207f0c3b5b4b4ff1768c4b5dc1a/apps/web/src/components/people-card.stories.tsx"
+              >View Storybook source <span aria-hidden="true">↗</span></a
+            >
+          </section>
+          <section id="herd" aria-labelledby="herd-title" class="entry">
+            <h2 id="herd-title">Herd cards</h2>
+            <p>
+              The Herd summary brings its topic, tags, access and membership
+              together. Members can open About for posting rules and more
+              detail.
+            </p>
+            <fieldset class="variants" hidden>
+              <legend>Component state</legend>
+              <label
+                ><input
+                  type="radio"
+                  name="herd-state"
+                  value="member"
+                  checked
+                />Member view</label
+              >
+              <label
+                ><input type="radio" name="herd-state" value="about" />About
+                expanded</label
+              >
+            </fieldset>
+            <figure data-state="member">
+              <div class="stage">
+                <img
+                  src="images/herd-member-light.png"
+                  width="780"
+                  height="784"
+                  style="--width: 390px"
+                  alt="Herd cards in the member view state"
+                />
+              </div>
+              <figcaption>
+                <strong>Member view</strong> The summary includes member count,
+                following status and settings.
+              </figcaption>
+            </figure>
+            <figure data-state="about">
+              <div class="stage">
+                <img
+                  src="images/herd-about-light.png"
+                  width="780"
+                  height="1194"
+                  style="--width: 390px"
+                  alt="Herd cards in the about expanded state"
+                />
+              </div>
+              <figcaption>
+                <strong>About expanded</strong> About this herd expands below
+                the summary to show supported post types and the Herd rules.
+              </figcaption>
+            </figure>
+            <a
+              class="source"
+              href="https://github.com/blittersptyltd/heard/blob/1a504ac476fb4207f0c3b5b4b4ff1768c4b5dc1a/apps/web/src/components/herd-card.stories.tsx"
+              >View Storybook source <span aria-hidden="true">↗</span></a
+            >
+          </section>
+          <section id="inbox" aria-labelledby="inbox-title" class="entry">
+            <h2 id="inbox-title">Conversation list</h2>
+            <p>
+              Keep unread activity and the current conversation easy to
+              identify. Long names and message previews share a bounded row.
+            </p>
+            <fieldset class="variants" hidden>
+              <legend>Component state</legend>
+              <label
+                ><input
+                  type="radio"
+                  name="inbox-state"
+                  value="messages"
+                  checked
+                />Selected and unread</label
+              >
+              <label
+                ><input type="radio" name="inbox-state" value="empty" />Empty
+                inbox</label
+              >
+            </fieldset>
+            <figure data-state="messages">
+              <div class="stage">
+                <img
+                  src="images/inbox-messages-light.png"
+                  width="764"
+                  height="502"
+                  style="--width: 382px"
+                  alt="Conversation list in the selected and unread state"
+                />
+              </div>
+              <figcaption>
+                <strong>Selected and unread</strong> The selected row includes
+                the latest preview, timestamp and unread count.
+              </figcaption>
+            </figure>
+            <figure data-state="empty">
+              <div class="stage">
+                <img
+                  src="images/inbox-empty-light.png"
+                  width="764"
+                  height="260"
+                  style="--width: 382px"
+                  alt="Conversation list in the empty inbox state"
+                />
+              </div>
+              <figcaption>
+                <strong>Empty inbox</strong> A short instruction explains how to
+                start a conversation when the inbox is empty.
+              </figcaption>
+            </figure>
+            <a
+              class="source"
+              href="https://github.com/blittersptyltd/heard/blob/1a504ac476fb4207f0c3b5b4b4ff1768c4b5dc1a/apps/web/src/components/conversation-list.stories.tsx"
+              >View Storybook source <span aria-hidden="true">↗</span></a
+            >
+          </section>
+          <section id="role" aria-labelledby="role-title" class="entry">
+            <h2 id="role-title">Agent access</h2>
+            <p>
+              Describe the role of an agent in the context of the conversation.
+              Social Chat and Direct Chat expose different capabilities.
+            </p>
+            <fieldset class="variants" hidden>
+              <legend>Component state</legend>
+              <label
+                ><input
+                  type="radio"
+                  name="role-state"
+                  value="social"
+                  checked
+                />Social Chat</label
+              >
+              <label
+                ><input type="radio" name="role-state" value="private" />Direct
+                Chat</label
+              >
+            </fieldset>
+            <figure data-state="social">
+              <div class="stage">
+                <img
+                  src="images/role-social-light.png"
+                  width="704"
+                  height="452"
+                  style="--width: 352px"
+                  alt="Agent access in the social chat state"
+                />
+              </div>
+              <figcaption>
+                <strong>Social Chat</strong> The social role description covers
+                conversation and permitted social replies.
+              </figcaption>
+            </figure>
+            <figure data-state="private">
+              <div class="stage">
+                <img
+                  src="images/role-private-light.png"
+                  width="704"
+                  height="620"
+                  style="--width: 352px"
+                  alt="Agent access in the direct chat state"
+                />
+              </div>
+              <figcaption>
+                <strong>Direct Chat</strong> The direct role description
+                explains where tasks run and the separate permission for posting
+                as the owner.
+              </figcaption>
+            </figure>
+            <a
+              class="source"
+              href="https://github.com/blittersptyltd/heard/blob/1a504ac476fb4207f0c3b5b4b4ff1768c4b5dc1a/apps/web/src/components/agent-access-summary.stories.tsx"
+              >View Storybook source <span aria-hidden="true">↗</span></a
+            >
+          </section>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
